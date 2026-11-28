@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123d32">
+<title>طلب خدمة خاصة | مبادرة المليون قطعة أرض</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#123d32;--green2:#1c6951;--gold:#c7a45e;--bg:#f3f6f2;--ink:#19372e;--muted:#718078}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Arial,sans-serif}
+header{background:linear-gradient(135deg,#102f29,#1d654e);color:#fff;text-align:center;padding:30px 18px 46px;border-radius:0 0 28px 28px}
+.mark{width:68px;height:68px;margin:auto;border:1px solid var(--gold);border-radius:20px;display:grid;place-items:center;font-size:32px}
+h1{font-size:22px;margin:12px 0 4px}header p{font-size:12px;color:#e0eae3;margin:0}
+main{max-width:620px;margin:-20px auto 30px;padding:0 14px}.card{background:#fff;border-radius:20px;padding:20px;box-shadow:0 10px 32px #102f2912;margin-bottom:14px}
+.notice{background:#fff8e8;border:1px solid #ead7a5;padding:13px;border-radius:12px;font-size:12px;line-height:1.9}
+h2{font-size:18px;margin:0 0 14px}label{display:block;font-size:13px;font-weight:700;margin:13px 0 6px}
+input,select,textarea{font:inherit;font-size:14px;width:100%;padding:12px;border:1px solid #dce5df;border-radius:11px;background:#fbfcfa;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid #b9d7c8;border-color:var(--green2)}
+button,.btn{border:0;border-radius:12px;background:var(--green);color:#fff;padding:13px 16px;font:700 14px Cairo;cursor:pointer;width:100%;margin-top:15px}
+button:disabled{opacity:.55;cursor:wait}.secondary{background:#eaf1ed;color:var(--green)}
+.row{display:flex;gap:10px;align-items:center}.row>*{flex:1}
+.fee{font-size:25px;font-weight:800;color:var(--green2);margin:5px 0}
+.help{font-size:11px;color:var(--muted);line-height:1.8}
+.hidden{display:none!important}.status{padding:13px;border-radius:12px;background:#edf5ef;line-height:1.9;font-size:13px;overflow-wrap:anywhere}
+.checkline{display:flex;gap:9px;align-items:flex-start;font-size:12px;line-height:1.8;margin-top:14px}.checkline input{width:18px;flex:0 0 18px;margin-top:5px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:12px 18px 28px}
+@media(min-width:600px){main{padding:0 20px}.card{padding:25px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="mark">🏡</div>
+ <h1>طلب خدمة خاصة بخصوص مبادرة المليون قطعة أرض</h1>
+ <p>استقبال طلبات الاستفسار والمساعدة الإدارية فقط</p>
+</header>
+<main>
+ <section class="card">
+  <div class="notice"><b>تنويه أساسي:</b> هذا موقع خدمة خاصة مستقل، وليس تابعاً لأي وزارة أو جهة حكومية، ولا يمثل بوابة تسجيل رسمية أو طلب تخصيص أرض. الخدمة تقتصر على المساعدة والاستفسار، ولا تضمن قبولاً أو تخصيصاً. تحقّق من شروط وإجراءات المبادرة لدى الجهة الحكومية المختصة قبل دفع أي مبلغ.</div>
+ </section>
+
+ <section class="card" id="formCard">
+  <h2>١. معلومات التواصل</h2>
+  <form id="requestForm">
+   <label for="name">الاسم الكامل</label><input id="name" maxlength="90" autocomplete="name" required placeholder="الاسم الكامل">
+   <div class="row">
+    <div><label for="birth">تاريخ الميلاد</label><input id="birth" type="date" required></div>
+    <div><label for="phone">رقم الهاتف</label><input id="phone" type="tel" inputmode="tel" maxlength="18" required placeholder="07xxxxxxxxx"></div>
+   </div>
+   <label for="province">المحافظة</label>
+   <select id="province" required><option value="">اختر المحافظة</option>
+    <option>بغداد</option><option>النجف</option><option>كربلاء</option><option>بابل</option><option>القادسية</option><option>المثنى</option><option>البصرة</option><option>ذي قار</option><option>ميسان</option><option>واسط</option><option>ديالى</option><option>الأنبار</option><option>صلاح الدين</option><option>كركوك</option><option>نينوى</option><option>أربيل</option><option>السليمانية</option><option>دهوك</option>
+   </select>
+   <label for="address">العنوان (القضاء/المنطقة)</label><input id="address" maxlength="140" required placeholder="القضاء والمنطقة">
+   <label for="details">ملاحظات أو نوع المساعدة المطلوبة (اختياري)</label><textarea id="details" rows="3" maxlength="500" placeholder="اكتب استفسارك"></textarea>
+   <label class="checkline"><input id="consent" type="checkbox" required><span>أوافق على إرسال بيانات التواصل أعلاه إلى مقدم الخدمة لغرض الرد على طلبي، وأفهم أنها خدمة خاصة وليست تسجيلاً حكومياً.</span></label>
+   <button id="submitBtn" type="submit">إرسال ومتابعة</button>
+  </form>
+ </section>
+
+ <section class="card hidden" id="paymentCard">
+  <h2>٢. أجور الخدمة الخاصة</h2>
+  <p class="help">لا تدفع قبل التأكد من هوية مقدم الخدمة واستحقاق الأجور. هذه أجور خدمة خاصة وليست رسماً حكومياً.</p>
+  <div class="fee">15,000 دينار عراقي</div>
+  <p><b>وسيلة الدفع:</b> رصيد زين العراق (أثير)، وفق التفاصيل التي يزودك بها مقدم الخدمة مباشرة.</p>
+  <label for="proof">إثبات التحويل أو الدفع (صورة إيصال فقط)</label>
+  <input id="proof" type="file" accept="image/jpeg,image/png,image/webp">
+  <p class="help">ارفع صورة إيصال/إشعار تحويل لا يظهر فيها رمز شحن قابل للاستخدام أو رقم سري. لا تدخل رقم بطاقة شحن أو PIN في الموقع.</p>
+  <label for="paymentNote">ملاحظة عن الدفع (اختياري)</label><input id="paymentNote" maxlength="160" placeholder="مثلاً: وقت التحويل أو آخر 4 أرقام من رقم العملية">
+  <button id="sendPaymentBtn" type="button">إرسال الطلب للمراجعة</button>
+  <p class="help">سيتم إرسال بيانات الطلب وإثبات الدفع إلى الإدارة لمراجعته. لا يعتبر الطلب مؤكداً قبل المراجعة.</p>
+ </section>
+
+ <section class="card hidden" id="resultCard">
+  <h2>٣. متابعة الطلب</h2>
+  <div class="status" id="resultText"></div>
+  <button id="checkBtn" type="button" class="secondary">تحديث حالة الطلب</button>
+  <button id="printBtn" type="button" class="secondary hidden">طباعة / حفظ PDF لتأكيد استلام الطلب</button>
+  <p class="help">احتفظ برقم المتابعة والرابط. لا تشارك رابط المتابعة مع الآخرين.</p>
+ </section>
+</main>
+<footer>خدمة خاصة مستقلة — ليست جهة حكومية ولا تمثل قبولاً أو تخصيصاً لأرض.</footer>
+<script>
+const API_BASE = "PASTE_YOUR_CLOUDFLARE_WORKER_URL_HERE";
+const $ = id => document.getElementById(id);
+let requestId = "", accessToken = "", approved = false;
+const show = id => $(id).classList.remove("hidden");
+function apiReady(){return API_BASE.startsWith("https://") && !API_BASE.includes("PASTE_");}
+function saveTracking(){try{sessionStorage.setItem("mlf_track",JSON.stringify({requestId,accessToken}));}catch(e){}}
+function loadTracking(){try{const x=JSON.parse(sessionStorage.getItem("mlf_track")||"null");if(x){requestId=x.requestId;accessToken=x.accessToken;show("resultCard");pollStatus();}}catch(e){}}
+function setMessage(t){$("resultText").textContent=t;}
+$("requestForm").addEventListener("submit",async e=>{
+ e.preventDefault();
+ if(!apiReady()){alert("لم يتم ربط خدمة الاستقبال بعد. لا ترسل بياناتك قبل نشر الخادم وإعداد رابط الخدمة.");return;}
+ const btn=$("submitBtn");btn.disabled=true;btn.textContent="جارٍ إرسال الطلب...";
+ const payload={name:$("name").value.trim(),birth:$("birth").value,phone:$("phone").value.trim(),province:$("province").value,address:$("address").value.trim(),details:$("details").value.trim(),consent:$("consent").checked};
+ try{
+  const r=await fetch(API_BASE+"/api/create",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+  const j=await r.json();if(!r.ok)throw new Error(j.error||"تعذر إرسال الطلب");
+  requestId=j.requestId;accessToken=j.accessToken;saveTracking();$("formCard").classList.add("hidden");show("paymentCard");show("resultCard");setMessage("تم إنشاء طلبك المبدئي. رقم المتابعة: "+requestId+" — أكمل خطوة إثبات الدفع إذا قررت الاستمرار بالخدمة.");window.scrollTo({top:document.body.scrollHeight,behavior:"smooth"});
+ }catch(err){alert(err.message);}finally{btn.disabled=false;btn.textContent="إرسال ومتابعة";}
+});
+$("sendPaymentBtn").addEventListener("click",async()=>{
+ if(!apiReady()){alert("خدمة الاستقبال غير مفعلة بعد.");return;}
+ const file=$("proof").files[0];if(!file){alert("أرفق صورة إيصال الدفع أولاً.");return;}
+ if(file.size>4*1024*1024){alert("حجم الصورة يجب ألا يتجاوز 4 ميغابايت.");return;}
+ if(!["image/jpeg","image/png","image/webp"].includes(file.type)){alert("الملف يجب أن يكون صورة JPG أو PNG أو WEBP.");return;}
+ const btn=$("sendPaymentBtn");btn.disabled=true;btn.textContent="جارٍ الإرسال...";
+ try{
+  const form=new FormData();form.append("requestId",requestId);form.append("accessToken",accessToken);form.append("proof",file);form.append("paymentNote",$("paymentNote").value.trim());
+  const r=await fetch(API_BASE+"/api/payment",{method:"POST",body:form});const j=await r.json();if(!r.ok)throw new Error(j.error||"تعذر إرسال الإثبات");
+  setMessage("تم استلام إثبات الدفع للمراجعة. رقم المتابعة: "+requestId+" — ستظهر حالة الطلب هنا بعد مراجعة الإدارة.");$("paymentCard").classList.add("hidden");await pollStatus();
+ }catch(err){alert(err.message);}finally{btn.disabled=false;btn.textContent="إرسال الطلب للمراجعة";}
+});
+async function pollStatus(){
+ if(!requestId||!apiReady())return;
+ try{const r=await fetch(API_BASE+"/api/status?id="+encodeURIComponent(requestId)+"&token="+encodeURIComponent(accessToken));const j=await r.json();if(!r.ok)throw new Error(j.error||"تعذر جلب الحالة");
+  const labels={created:"بانتظار إثبات الدفع أو استكمال الطلب",payment_received:"وصل إثبات الدفع وهو قيد المراجعة",approved:"تمت الموافقة على استلام طلب الخدمة",rejected:"لم تتم الموافقة على الطلب — يرجى التواصل مع مقدم الخدمة"};
+  approved=j.status==="approved";setMessage((labels[j.status]||"حالة الطلب: "+j.status)+"\nرقم المتابعة: "+requestId+"\nتاريخ الطلب: "+j.createdAt);
+  if(approved)show("printBtn");
+ }catch(e){setMessage("تعذر تحديث حالة الطلب حالياً. احتفظ برقم المتابعة: "+requestId);}
+}
+$("checkBtn").addEventListener("click",pollStatus);
+$("printBtn").addEventListener("click",()=>{if(!approved)return;const w=window.open("","_blank");if(!w){alert("اسمح بفتح نافذة الطباعة.");return;}w.document.write(`<html lang="ar" dir="rtl"><meta charset="utf-8"><title>تأكيد استلام طلب خدمة</title><body style="font-family:Arial;padding:35px;line-height:2"><h2>تأكيد استلام طلب خدمة خاصة</h2><p>هذا المستند يؤكد موافقة مقدم الخدمة على استلام طلب الخدمة فقط.</p><p><b>رقم المتابعة:</b> ${requestId}</p><p><b>الحالة:</b> تمت الموافقة على استلام طلب الخدمة</p><p>هذا المستند ليس استمارة حكومية ولا يمثل قبولاً أو تخصيصاً لقطعة أرض.</p><button onclick="print()">طباعة / حفظ PDF</button></body></html>`);w.document.close();});
+loadTracking();
+</script>
+</body>
+</html>
