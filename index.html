@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123c32">
+<title>استمارة المليون قطعة أرض</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Cairo,sans-serif;
+ background:#f3f6f2;
+ color:#18352d;
+}
+header{
+ background:linear-gradient(135deg,#103d32,#1b6650);
+ color:white;
+ padding:35px 20px 45px;
+ text-align:center;
+ border-radius:0 0 30px 30px;
+}
+.logo{
+ width:75px;height:75px;
+ margin:auto;
+ border:2px solid #d8bc78;
+ border-radius:22px;
+ display:grid;place-items:center;
+ font-size:35px;
+}
+header h1{font-size:23px;margin:15px 0 5px}
+header p{font-size:13px;color:#e0e9df;margin:0}
+.container{
+ max-width:540px;
+ margin:-20px auto 30px;
+ padding:0 15px;
+}
+.card{
+ background:white;
+ padding:22px;
+ border-radius:20px;
+ box-shadow:0 8px 30px #18352d12;
+}
+.notice{
+ background:#fff8e9;
+ border:1px solid #ead8a9;
+ padding:13px;
+ border-radius:12px;
+ font-size:12px;
+ line-height:2;
+ margin-bottom:20px;
+}
+h2{font-size:19px;margin:0 0 18px}
+label{
+ display:block;
+ font-size:13px;
+ font-weight:700;
+ margin:14px 0 6px;
+}
+input,select,textarea{
+ width:100%;
+ padding:13px;
+ border:1px solid #dce5df;
+ border-radius:11px;
+ font-family:inherit;
+ font-size:14px;
+ background:#fbfcfa;
+ outline:none;
+}
+input:focus,select:focus,textarea:focus{
+ border-color:#24745a;
+}
+button{
+ width:100%;
+ border:0;
+ border-radius:12px;
+ padding:14px;
+ background:#155641;
+ color:white;
+ font-family:inherit;
+ font-size:15px;
+ font-weight:700;
+ margin-top:20px;
+}
+button:active{transform:scale(.99)}
+.small{
+ font-size:11px;
+ color:#77857e;
+ line-height:1.9;
+ text-align:center;
+ margin-top:16px;
+}
+footer{
+ text-align:center;
+ font-size:11px;
+ color:#7d8982;
+ padding:15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">🏡</div>
+ <h1>استمارة المليون قطعة أرض</h1>
+ <p>خدمة خاصة للاستفسار والمساعدة بشأن التقديم</p>
+</header>
+
+<main class="container">
+ <section class="card">
+  <div class="notice">
+   <strong>تنويه مهم</strong><br>
+   هذه منصة خدمة خاصة مستقلة وليست موقعاً حكومياً.
+   لا تمثل هذه الاستمارة طلباً حكومياً ولا تمنح أولوية أو قبولاً بتخصيص أرض.
+   يرجى التحقق من الإعلانات والتعليمات الرسمية قبل دفع أي مبالغ.
+  </div>
+
+  <h2>📝 استمارة بيانات التواصل</h2>
+
+  <form id="requestForm">
+   <label>الاسم الكامل</label>
+   <input id="name" required maxlength="100"
+    placeholder="اكتب اسمك الكامل">
+
+   <label>تاريخ الميلاد</label>
+   <input id="birth" type="date" required>
+
+   <label>رقم الهاتف</label>
+   <input id="phone" type="tel" required
+    inputmode="tel" placeholder="07xxxxxxxxx">
+
+   <label>المحافظة</label>
+   <select id="city" required>
+    <option value="">اختر المحافظة</option>
+    <option>النجف</option>
+    <option>بغداد</option>
+    <option>كربلاء</option>
+    <option>بابل</option>
+    <option>القادسية</option>
+    <option>المثنى</option>
+    <option>البصرة</option>
+    <option>ذي قار</option>
+    <option>ميسان</option>
+    <option>واسط</option>
+    <option>ديالى</option>
+    <option>الأنبار</option>
+    <option>صلاح الدين</option>
+    <option>كركوك</option>
+    <option>نينوى</option>
+    <option>أربيل</option>
+    <option>السليمانية</option>
+    <option>دهوك</option>
+   </select>
+
+   <label>العنوان</label>
+   <input id="address" required
+    placeholder="القضاء والمنطقة">
+
+   <label>تفاصيل الاستفسار (اختياري)</label>
+   <textarea id="details" rows="3"
+    placeholder="اكتب استفسارك هنا"></textarea>
+
+   <label style="display:flex;gap:8px;align-items:flex-start">
+    <input type="checkbox" id="agree" required
+     style="width:18px;margin-top:5px">
+    <span>أوافق على استخدام بيانات التواصل للرد على استفساري، وأعلم أن هذه خدمة خاصة وليست جهة حكومية.</span>
+   </label>
+
+   <button type="submit">تجهيز طلب الاستفسار</button>
+  </form>
+
+  <p class="small">
+   لا تدخل رقم البطاقة الوطنية أو الرقم السري لبطاقة الشحن.
+   إرسال هذه النسخة لا يعني التسجيل في برنامج حكومي.
+  </p>
+ </section>
+</main>
+
+<footer>
+ جميع الحقوق محفوظة © 2026
+</footer>
+
+<script>
+document.getElementById("requestForm").addEventListener("submit",async function(e){
+ e.preventDefault();
+
+ const data = [
+  "طلب استفسار عن خدمة المليون قطعة أرض",
+  "الاسم: "+document.getElementById("name").value,
+  "المواليد: "+document.getElementById("birth").value,
+  "الهاتف: "+document.getElementById("phone").value,
+  "المحافظة: "+document.getElementById("city").value,
+  "العنوان: "+document.getElementById("address").value,
+  "التفاصيل: "+document.getElementById("details").value
+ ].join("\n");
+
+ try{
+  await navigator.clipboard.writeText(data);
+  alert("تم تجهيز بيانات الاستفسار ونسخها. أرسلها إلى مقدم الخدمة عبر وسيلة التواصل المتفق عليها.");
+ }catch(err){
+  alert("تعذر النسخ تلقائياً. يرجى المحاولة من متصفح آخر.");
+ }
+});
+</script>
+</body>
+</html>
