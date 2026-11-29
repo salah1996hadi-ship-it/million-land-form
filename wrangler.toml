@@ -1,0 +1,9 @@
+
+name = "million-land-api"
+main = "worker.js"
+compatibility_date = "2026-11-29"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "REQUESTS"
+id = "2439844bdb6a4a5180d0a99cd02a25ff"
